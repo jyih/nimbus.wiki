@@ -5,9 +5,6 @@ Nimbus Sounds is a full-stack web application inspired by [SoundCloud](https://s
 ## [Feature List](https://github.com/jyih/nimbus/wiki/Feature-List)
 List of features needed for the minimum viable product
 
-## [User Stories and Acceptance Criteria](https://github.com/jyih/pokeprobe/wiki/User-Stories)
-List of user stories for each feature and their respective acceptance criteria
-
 ## [Database Schema](https://github.com/jyih/nimbus/wiki/Data-Schema)
 Schema of the PostgresQL database
 
