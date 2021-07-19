@@ -8,7 +8,7 @@ List of features needed for the minimum viable product, MVP
 ## [User Stories and Acceptance Criteria](https://github.com/jyih/pokeprobe/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
 
-## [Data Schema](https://github.com/jyih/nimbus/wiki/Data-Schema)
+## [Database Schema](https://github.com/jyih/nimbus/wiki/Data-Schema)
 Schema of the PostgresQL database
 
 ## [API Documentation](https://github.com/jyih/nimbus/wiki/API-Documentation)
