@@ -3,7 +3,7 @@
 Nimbus Sounds is a full-stack web application inspired by [SoundCloud](https://soundcloud.com/). Nimbus lets users discover and enjoy music from the community.
 
 ## [Feature List](https://github.com/jyih/nimbus/wiki/Feature-List)
-List of features needed for the minimum viable product, MVP
+List of features needed for the minimum viable product
 
 ## [User Stories and Acceptance Criteria](https://github.com/jyih/pokeprobe/wiki/User-Stories)
 List of user stories for each feature and their respective acceptance criteria
