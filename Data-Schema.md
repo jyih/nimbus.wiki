@@ -1,4 +1,4 @@
-![data-schema](https://github.com/jyih/nimbus/references/data-schema.png)
+![data-schema](https://github.com/jyih/nimbus/blob/80858ccf66bb6690cfdfd2bb341ef56a03e53464/references/data-schema.png)
 
 ## Users
 | column name | data type | constraints |
