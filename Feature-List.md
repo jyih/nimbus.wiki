@@ -13,7 +13,7 @@
 
 
 
-## Bonus Features:
+## Future Features:
 ### Comments
 * Users can post comments to songs
 ### User Profiles
